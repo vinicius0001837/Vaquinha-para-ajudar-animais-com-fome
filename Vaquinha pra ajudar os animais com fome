@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vaquinha Animal — Doe e Salve Vidas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f3f5f7;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2ecc71, #27ae60);
+      padding: 60px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      margin-bottom: 25px;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #27ae60;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 1.15em;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #219150;
+    }
+
+    .progress {
+      background: #e0e0e0;
+      height: 18px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 10px 0;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: #27ae60;
+      width: 45%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #2ecc71;
+      color: white;
+      margin-top: 30px;
+    }
+
+    .pix-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .pix-key {
+      background: #f1f1f1;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 1.1em;
+      border: 1px solid #ccc;
+      user-select: all;
+    }
+
+    .copy-btn {
+      background: #3498db;
+      padding: 12px 20px;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .copy-btn:hover {
+      background: #2d82ba;
+    }
+
+    .qr {
+      max-width: 240px;
+    }
+  </style>
+
+  <script>
+    function copiarPIX() {
+      const chave = "chavepix-aqui@exemplo.com"; // ALTERE AQUI!
+      navigator.clipboard.writeText(chave);
+      alert("Chave PIX copiada!");
+    }
+  </script>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Vaquinha Animal</h1>
+  <p>Doe e ajude animais resgatados a terem uma nova chance</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🐾 Sobre a Vaquinha</h2>
+    <p>
+      Resgatamos animais doentes, abandonados ou feridos.  
+      Sua doação mantém cirurgias, alimentação, remédios e tratamentos funcionando.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🐶 Caso do Momento: Lola</h2>
+    <img src="https://placekitten.com/1000/450" alt="Animal resgatado">
+
+    <p>
+      Lola foi encontrada com a pata quebrada e precisa de cirurgia especializada.  
+      Cada doação aproxima ela da chance de uma vida nova.
+    </p>
+
+    <h3>🎯 Meta: R$ 3.500,00</h3>
+    <p><strong>Arrecadado:</strong> R$ 1.575,00</p>
+
+    <div class="progress">
+      <div class="progress-bar"></div>
+    </div>
+
+    <h3>💚 Doe pelo PIX</h3>
+
+    <div class="pix-box">
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=chavepix-aqui@exemplo.com" alt="QR Code PIX">
+
+      <div>
+        <div class="pix-key">💳 chavepix-aqui@exemplo.com</div>
+        <br>
+        <div class="copy-btn" onclick="copiarPIX()">📋 Copiar Chave PIX</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>📩 Contato</h2>
+    <p>Email: contato@vaquinhaanimal.com</p>
+    <p>Instagram: @vaquinhaanimal</p>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 Vaquinha Animal — Juntos salvamos vidas 🐾
+</footer>
+
+</body>
+</html>
